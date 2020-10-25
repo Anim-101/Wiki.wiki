@@ -1,0 +1,1 @@
+**First time loging:** psql -U postgress
