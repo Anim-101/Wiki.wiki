@@ -1,1 +1,0 @@
-# Database segment to store command snippets.
