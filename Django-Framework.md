@@ -2,6 +2,10 @@
 
 ***
 ## Windows 7 based Wiki:>  
+* ### project & virtual environment setup
+   * **creating env at current directory:** python -m venv env
+   * **downloading Django:** pip install django
+
 * ### manage.py
    * **help:** python manage.py help
    * **starting new application:** python manage.py startapp appname
