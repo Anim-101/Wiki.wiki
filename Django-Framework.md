@@ -4,7 +4,9 @@
 ## Windows 7 based Wiki:>  
 * ### project & virtual environment setup
    * **creating env at current directory:** python -m venv env
+   * **activate virtual environment in current directory:** env\Scripts\activate.bat
    * **downloading Django:** pip install django
+   * **starting initial project:** django-admin startproject projectname
 
 * ### manage.py
    * **help:** python manage.py help
