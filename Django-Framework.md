@@ -16,3 +16,9 @@
    * **creating super user:** python manage.py createsuperuser
    * **migrating changes:** ptyhon manage.py makemigration appname
    * **apply migration:** python manage.py migrate
+
+***
+## Linux distro (ubuntu) based wiki:>  
+* ### project & virtual environment setup
+   * **creating env at user's home directory:** python -m venv ~/env
+   * **activate virtual environment in current directory:** source ~/env/bin/activate
