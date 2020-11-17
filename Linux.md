@@ -1,2 +1,2 @@
 # Linux - Day to Day Commands => Distros: /*  
-  * (Ubuntu)
+  * [**Ubuntu**](https://github.com/Anim-101/Wiki/wiki/Ubuntu)
