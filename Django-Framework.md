@@ -1,4 +1,4 @@
-# Hello, Python Django Framework.
+# Hello, Python Django Framework.📓
 
 ***
 ## Windows 7 based Wiki:>  
@@ -14,7 +14,7 @@
    * **running a server:** python manage.py runserver
    * **collecting static files:** python manage.py collectstatic
    * **creating super user:** python manage.py createsuperuser
-   * **migrating changes:** ptyhon manage.py makemigration appname
+   * **migrating changes:** python manage.py makemigration appname
    * **apply migration:** python manage.py migrate
 
 ***
