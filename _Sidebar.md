@@ -15,3 +15,5 @@
 * [**Database**](https://github.com/Anim-101/Wiki/wiki/Database)  
   * [PostgreSQL](https://github.com/Anim-101/Wiki/wiki/PostgreSQL)  
   * [MongoDB](https://github.com/Anim-101/Wiki/wiki/MongoDB)  
+* [**Documentations**](https://github.com/Anim-101/Wiki/wiki/Documentations)
+  * [Postman API Documentation Template](https://github.com/Anim-101/Wiki/wiki/Postman-API-Documentation-Template)
