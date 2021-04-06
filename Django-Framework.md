@@ -1,7 +1,7 @@
 # Hello, Python Django Framework.📓
 
 ***
-## Windows 7 based Wiki:>  
+## Windows based Wiki:>  
 * ### project & virtual environment setup
    * **creating env at current directory:** python -m venv env
    * **activate virtual environment in current directory:** env\Scripts\activate.bat
